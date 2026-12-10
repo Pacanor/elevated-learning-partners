@@ -8,3 +8,17 @@ dist
 
 # Local hold for assets not shipped with the site
 _assets-hold/
+
+# Environment files and secrets: never commit
+.env
+.env.*
+.secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+service-account*.json
+*-adminsdk-*.json
+credentials.json
+!.env.example
